@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to the splash page.
 
 
-## Sell
+## Product
 
 ### Sell a Product
 * As a logged in user, I want to be able to put creations up for sale.
