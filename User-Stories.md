@@ -70,7 +70,7 @@
     * I can click "Delete" to permanently delete an item I have put up for sale.
       * So when I run out of stock or choose to stop selling the item, I can remove it from sale.
 
-## Cart
+## Orders
 ### Add Item to Cart
 * As a logged in user, I want to be able to add products to my cart.
   * When I'm on the '/products/:id' page:
