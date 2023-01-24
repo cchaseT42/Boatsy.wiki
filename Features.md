@@ -9,14 +9,14 @@
 * Logged in users can edit and delete products they have for sale.
 * All users can view products for sale.
 
-## 3. Orders
+## 3. Cart
 * Logged in users can add products to their shopping cart.
 * Logged in users can view their shopping cart and adjust quantities or remove products from it.
 
-## 4. Favorite
-* Logged in users can add products to a favorites list
-* Logged in users can add an item to their favorites from the item's page.
-* Logged in users can remove products from their favorites from either the item's page or the favorites list.
+## 4. Orders
+* Logged in users can create orders from their shopping cart
+* Logged in users can edit their orders from their orders page.
+* Logged in users can cancel orders from their orders page.
 
 ## 5. Reviews
 * Logged in users can review products
