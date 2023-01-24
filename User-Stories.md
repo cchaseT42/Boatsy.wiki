@@ -70,7 +70,7 @@
     * I can click "Delete" to permanently delete an item I have put up for sale.
       * So when I run out of stock or choose to stop selling the item, I can remove it from sale.
 
-## Orders
+## Cart
 ### Add Item to Cart
 * As a logged in user, I want to be able to add products to my cart.
   * When I'm on the '/products/:id' page:
@@ -90,7 +90,6 @@
   * When I'm on the '/my-cart' page:
     * I can use an edit button to edit the quantity of a product in my cart.
       * So that I can add or remove an amount of products from my cart.
-
 
 ### Deleting products from my Cart
 
