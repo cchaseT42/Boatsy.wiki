@@ -18,8 +18,11 @@
 * Logged in users can add an item to their favorites from the item's page.
 * Logged in users can remove products from their favorites from either the item's page or the favorites list.
 
-## 5. Category Sorting
-* Users can sort products by category
+## 5. Reviews
+* Logged in users can review products
+* Logged in users can view reviews on existing products
+* Logged in users can edit their own reviews
+* Logged in users can delete their own reviews
 
 # Bonus Features
 
