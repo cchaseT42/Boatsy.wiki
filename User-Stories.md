@@ -59,7 +59,7 @@
 ### Updating Products
 
 * As a logged in user, I want to be able to edit my products by clicking an edit button on the item's page.
-  * When I'm on the '/products/:id' or '/users/:id/products' pages:
+  * When I'm on the '/products/:id'page:
     * I can click "Edit" to make changes to products I am selling.
       * So that I can keep my listing information up to date or fix mistakes.
 
