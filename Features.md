@@ -30,5 +30,6 @@
 ## 6. AWS Implementation
 * Users can upload images to be used for their products rather than link a url.
 
-## 7. Search
-* All users can use the search bar to search for specific products.
+## 7. Favorites
+* Logged in users can add or remove items from their favorites.
+* Logged in users can view their favorites from the favorites page and remove them from there.
