@@ -16,8 +16,7 @@
 ## 4. Orders
 * Logged in users can create orders from their shopping cart
 * Logged in users can view their orders from their orders page
-* Logged in users can edit their orders from their orders page.
-* Logged in users can cancel orders from their orders page.
+* Logged in users can cancel orders from the view order page
 
 ## 5. Reviews
 * Logged in users can review products
